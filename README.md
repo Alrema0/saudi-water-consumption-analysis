@@ -24,7 +24,7 @@ I only have 10 yearly values per region, which isn't enough for anything complic
 
 | Method | Average error (weighted by population) | Regions under 10% error |
 |---|---|---|
-| Last known value (2018) | about 10% | 6 of 13 |
+| Last known value (2018) | about 11% | 6 of 13 |
 | Linear trend | about 11% | 5 of 13 |
 | Theil-Sen trend | about 11% | 5 of 13 |
 | Average of 2016-2018 | about 12% | 3 of 13 |
