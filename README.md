@@ -1,6 +1,6 @@
 # Saudi water use per person, by region
 
-I work on a water project, so I wanted to look at the public numbers myself: how much water does one person use per day in each region of Saudi Arabia, how did it change over the years, and could you have predicted it?
+Saudi Arabia is one of the driest countries in the world, so I wanted to look at the public numbers myself: how much water does one person use per day in each region of Saudi Arabia, how did it change over the years, and could you have predicted it?
 
 I put the official tables into a SQLite database, did most of the analysis in SQL, and used Python for the forecasting part and the charts.
 
