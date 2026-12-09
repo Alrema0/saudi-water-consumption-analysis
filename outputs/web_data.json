@@ -1,0 +1,502 @@
+{
+ "years": [
+  2009,
+  2010,
+  2011,
+  2012,
+  2013,
+  2014,
+  2015,
+  2016,
+  2017,
+  2018
+ ],
+ "regions": [
+  {
+   "id": "Riyadh",
+   "ar": "الرياض",
+   "series": [
+    289,
+    292,
+    292,
+    285,
+    293,
+    304,
+    337,
+    353,
+    357,
+    348
+   ],
+   "lpcd2022": 353,
+   "popShare": 26.7,
+   "anomalyYears": []
+  },
+  {
+   "id": "Makkah",
+   "ar": "مكة المكرمة",
+   "series": [
+    189,
+    214,
+    237,
+    241,
+    246,
+    248,
+    237,
+    233,
+    240,
+    237
+   ],
+   "lpcd2022": 279,
+   "popShare": 24.9,
+   "anomalyYears": []
+  },
+  {
+   "id": "Madinah",
+   "ar": "المدينة المنورة",
+   "series": [
+    229,
+    232,
+    219,
+    220,
+    235,
+    231,
+    231,
+    242,
+    258,
+    300
+   ],
+   "lpcd2022": 344,
+   "popShare": 6.6,
+   "anomalyYears": []
+  },
+  {
+   "id": "Al-Qassim",
+   "ar": "القصيم",
+   "series": [
+    295,
+    263,
+    252,
+    245,
+    243,
+    241,
+    258,
+    244,
+    124,
+    326
+   ],
+   "lpcd2022": 330,
+   "popShare": 4.2,
+   "anomalyYears": [
+    2017
+   ]
+  },
+  {
+   "id": "Eastern Region",
+   "ar": "المنطقة الشرقية",
+   "series": [
+    380,
+    344,
+    370,
+    374,
+    377,
+    374,
+    364,
+    378,
+    381,
+    368
+   ],
+   "lpcd2022": 352,
+   "popShare": 15.9,
+   "anomalyYears": []
+  },
+  {
+   "id": "Asir",
+   "ar": "عسير",
+   "series": [
+    78,
+    83,
+    85,
+    89,
+    98,
+    99,
+    104,
+    127,
+    125,
+    127
+   ],
+   "lpcd2022": 161,
+   "popShare": 6.3,
+   "anomalyYears": []
+  },
+  {
+   "id": "Tabuk",
+   "ar": "تبوك",
+   "series": [
+    192,
+    199,
+    174,
+    168,
+    283,
+    299,
+    211,
+    220,
+    158,
+    209
+   ],
+   "lpcd2022": 226,
+   "popShare": 2.8,
+   "anomalyYears": []
+  },
+  {
+   "id": "Hail",
+   "ar": "حائل",
+   "series": [
+    137,
+    136,
+    110,
+    105,
+    130,
+    170,
+    220,
+    224,
+    228,
+    245
+   ],
+   "lpcd2022": 226,
+   "popShare": 2.3,
+   "anomalyYears": []
+  },
+  {
+   "id": "Northern Borders",
+   "ar": "الحدود الشمالية",
+   "series": [
+    108,
+    143,
+    136,
+    202,
+    170,
+    162,
+    164,
+    181,
+    224,
+    248
+   ],
+   "lpcd2022": 194,
+   "popShare": 1.2,
+   "anomalyYears": []
+  },
+  {
+   "id": "Jazan",
+   "ar": "جازان",
+   "series": [
+    36,
+    35,
+    31,
+    57,
+    66,
+    76,
+    136,
+    108,
+    102,
+    147
+   ],
+   "lpcd2022": 218,
+   "popShare": 4.4,
+   "anomalyYears": [
+    2015
+   ]
+  },
+  {
+   "id": "Najran",
+   "ar": "نجران",
+   "series": [
+    56,
+    54,
+    47,
+    45,
+    114,
+    88,
+    108,
+    116,
+    105,
+    143
+   ],
+   "lpcd2022": 143,
+   "popShare": 1.8,
+   "anomalyYears": []
+  },
+  {
+   "id": "Al-Bahah",
+   "ar": "الباحة",
+   "series": [
+    57,
+    60,
+    61,
+    80,
+    102,
+    153,
+    232,
+    254,
+    189,
+    180
+   ],
+   "lpcd2022": 308,
+   "popShare": 1.1,
+   "anomalyYears": []
+  },
+  {
+   "id": "Al-Jouf",
+   "ar": "الجوف",
+   "series": [
+    225,
+    239,
+    240,
+    246,
+    228,
+    225,
+    222,
+    242,
+    149,
+    253
+   ],
+   "lpcd2022": 177,
+   "popShare": 1.9,
+   "anomalyYears": [
+    2017
+   ]
+  },
+  {
+   "id": "Kingdom",
+   "ar": "المملكة",
+   "series": [
+    227,
+    231,
+    235,
+    238,
+    249,
+    253,
+    263,
+    270,
+    265,
+    278
+   ],
+   "lpcd2022": null,
+   "popShare": null,
+   "anomalyYears": []
+  }
+ ],
+ "sector": {
+  "years": [
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018
+  ],
+  "Municipal": [
+   2284,
+   2423,
+   2527,
+   2731,
+   2874,
+   3025,
+   3129,
+   3150,
+   3392
+  ],
+  "Industrial": [
+   753,
+   800,
+   843,
+   890,
+   930,
+   977,
+   1015,
+   1000,
+   1400
+  ],
+  "Agricultural": [
+   14410,
+   15970,
+   17514,
+   18639,
+   19612,
+   20831,
+   19789,
+   19200,
+   21200
+  ]
+ },
+ "backtest": {
+  "bestMethod": "Last value (2018)",
+  "summary": [
+   {
+    "method": "Last value (2018)",
+    "MAE_lpcd": 39.2,
+    "MAPE_pct": 16.7,
+    "pop_weighted_MAPE_pct": 10.5,
+    "regions_within_10pct": 6.0
+   },
+   {
+    "method": "Linear trend (OLS)",
+    "MAE_lpcd": 38.2,
+    "MAPE_pct": 16.7,
+    "pop_weighted_MAPE_pct": 10.7,
+    "regions_within_10pct": 5.0
+   },
+   {
+    "method": "Robust trend (Theil-Sen)",
+    "MAE_lpcd": 41.9,
+    "MAPE_pct": 18.0,
+    "pop_weighted_MAPE_pct": 11.0,
+    "regions_within_10pct": 5.0
+   },
+   {
+    "method": "Average of 2016-2018",
+    "MAE_lpcd": 44.2,
+    "MAPE_pct": 18.5,
+    "pop_weighted_MAPE_pct": 12.2,
+    "regions_within_10pct": 3.0
+   }
+  ],
+  "byRegion": [
+   {
+    "region_en": "Riyadh",
+    "forecast_2022": 348.0,
+    "actual_2022": 353.0,
+    "abs_pct_error": 1.4
+   },
+   {
+    "region_en": "Makkah",
+    "forecast_2022": 237.0,
+    "actual_2022": 279.0,
+    "abs_pct_error": 15.1
+   },
+   {
+    "region_en": "Madinah",
+    "forecast_2022": 300.0,
+    "actual_2022": 344.0,
+    "abs_pct_error": 12.8
+   },
+   {
+    "region_en": "Al-Qassim",
+    "forecast_2022": 326.0,
+    "actual_2022": 330.0,
+    "abs_pct_error": 1.2
+   },
+   {
+    "region_en": "Eastern Region",
+    "forecast_2022": 368.0,
+    "actual_2022": 352.0,
+    "abs_pct_error": 4.5
+   },
+   {
+    "region_en": "Asir",
+    "forecast_2022": 127.0,
+    "actual_2022": 161.0,
+    "abs_pct_error": 21.1
+   },
+   {
+    "region_en": "Tabuk",
+    "forecast_2022": 209.0,
+    "actual_2022": 226.0,
+    "abs_pct_error": 7.5
+   },
+   {
+    "region_en": "Hail",
+    "forecast_2022": 245.0,
+    "actual_2022": 226.0,
+    "abs_pct_error": 8.4
+   },
+   {
+    "region_en": "Northern Borders",
+    "forecast_2022": 248.0,
+    "actual_2022": 194.0,
+    "abs_pct_error": 27.8
+   },
+   {
+    "region_en": "Jazan",
+    "forecast_2022": 147.0,
+    "actual_2022": 218.0,
+    "abs_pct_error": 32.6
+   },
+   {
+    "region_en": "Najran",
+    "forecast_2022": 143.0,
+    "actual_2022": 143.0,
+    "abs_pct_error": 0.0
+   },
+   {
+    "region_en": "Al-Bahah",
+    "forecast_2022": 180.0,
+    "actual_2022": 308.0,
+    "abs_pct_error": 41.6
+   },
+   {
+    "region_en": "Al-Jouf",
+    "forecast_2022": 253.0,
+    "actual_2022": 177.0,
+    "abs_pct_error": 42.9
+   }
+  ]
+ },
+ "population2022": 32175224,
+ "volume2022": [
+  {
+   "region_en": "Riyadh",
+   "volume_million_m3": 1106.9
+  },
+  {
+   "region_en": "Makkah",
+   "volume_million_m3": 815.9
+  },
+  {
+   "region_en": "Eastern Region",
+   "volume_million_m3": 657.3
+  },
+  {
+   "region_en": "Madinah",
+   "volume_million_m3": 266.6
+  },
+  {
+   "region_en": "Al-Qassim",
+   "volume_million_m3": 162.8
+  },
+  {
+   "region_en": "Asir",
+   "volume_million_m3": 119.1
+  },
+  {
+   "region_en": "Jazan",
+   "volume_million_m3": 112.6
+  },
+  {
+   "region_en": "Tabuk",
+   "volume_million_m3": 74.3
+  },
+  {
+   "region_en": "Hail",
+   "volume_million_m3": 61.0
+  },
+  {
+   "region_en": "Al-Bahah",
+   "volume_million_m3": 39.8
+  },
+  {
+   "region_en": "Al-Jouf",
+   "volume_million_m3": 39.5
+  },
+  {
+   "region_en": "Najran",
+   "volume_million_m3": 30.2
+  },
+  {
+   "region_en": "Northern Borders",
+   "volume_million_m3": 27.3
+  }
+ ]
+}
